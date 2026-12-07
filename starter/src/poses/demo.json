@@ -1,0 +1,49 @@
+{
+ "dir": "demo/b",
+ "poses": {
+  "kai_stand": {
+   "w": 371,
+   "h": 1255,
+   "neck": [
+    179.8,
+    177
+   ],
+   "head": [
+    112,
+    0,
+    238,
+    199
+   ],
+   "char": "kai",
+   "faces": "front",
+   "bodyScale": 1,
+   "headScale": 1,
+   "fit": "height",
+   "collar": true,
+   "tone": null,
+   "verified": "example"
+  },
+  "kai_punch": {
+   "w": 605,
+   "h": 1125,
+   "neck": [
+    181.3,
+    129
+   ],
+   "head": [
+    77,
+    0,
+    212,
+    150
+   ],
+   "char": "kai",
+   "faces": "right",
+   "bodyScale": 1,
+   "headScale": 1,
+   "fit": "height",
+   "collar": true,
+   "tone": null,
+   "verified": "example"
+  }
+ }
+}
