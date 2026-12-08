@@ -8,7 +8,14 @@ A Claude Code skill plus a ready-to-render Remotion starter. Tell Claude what yo
 
 [![Subscribe on YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCgDMLAv68Iww6yEO2TroZfA?sub_confirmation=1)
 
-<img src="assets/demo.gif" width="270" alt="Demo: Kai punches toward the camera, then turns and punches a target on the left" />
+<table>
+<tr>
+<td align="center"><img src="assets/honey-badger.gif" width="250" alt="Honey Badger Short: a masked intruder runs from a growling honey badger" /><br/><b>Honey Badger</b></td>
+<td align="center"><img src="assets/one-punch-man.gif" width="250" alt="One Punch Man Short: Saitama faces a monster on a ruined street" /><br/><b>One Punch Man</b></td>
+</tr>
+</table>
+
+<sub>Made with this skill, from my channel.</sub>
 
 </div>
 
